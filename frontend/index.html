@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clocktower Stats</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="scripts.js" type="text/javascript" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Clocktower Stats</h1>
+  </header>
+
+  <label for="player-select">Choose a player:</label>
+  <select name="player" id="player-select">
+    <option value="">--Please choose an option--</option>
+  </select>
+
+  <br><br>
+
+  <label for="group-select">Choose a group:</label>
+  <select name="groups" id="group-select">
+    <option value="">--Please choose an option--</option>
+  </select>
+
+  <br><br>
+
+  <label for="alignment-select">Choose an alignment:</label>
+  <select name="alignments" id="alignment-select">
+    <option value="">--Please choose an option--</option>
+  </select>
+
+  <br><br>
+  <button id="submit">Submit</button>
+  <br><br>
+
+  <table id="all-stats">
+    <thead>
+      <tr>
+        <th scope="col">Player</th>
+        <th scope="col">Total Games</th>
+        <th scope="col">Evil Games</th>
+        <th scope="col">Good Games</th>
+        <th scope="col">Win Rate</th>
+        <th scope="col">Good Win Rate</th>
+        <th scope="col">Evil Win Rate</th>
+      </tr>
+    </thead>
+    <tbody>
+    </tbody>
+  </table>
+
+  <footer>
+    <p>&copy; 2026 Your Name</p>
+  </footer>
+</body>
+</html>
