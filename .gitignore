@@ -1,3 +1,4 @@
 games
 draft
 *.db
+__pycache__
