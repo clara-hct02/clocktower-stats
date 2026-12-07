@@ -36,10 +36,11 @@ def load_game(conn, game):
             VALUES (?, ?, ?, ?, ?)
         """, (game["id"], p["name"], p["role"], p.get("secondary_role"), p["team"]))
 
-def load_folder(conn, folder="data/games"):
-    for path in sorted(glob.glob(os.path.join(folder, "*.json"))):
-        with open(path, encoding="utf-8") as f:
-            load_game(conn, json.load(f))
+def load_folder(conn):
+    for root, dirs, files in os.walk('data/games/'):
+        for n in files:
+            with open(os.path.join(root, n), encoding="utf-8") as f:
+                load_game(conn, json.load(f))
 
 def load_all(conn):
     load_roles(conn)
