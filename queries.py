@@ -1,3 +1,9 @@
+def allPlayers(conn):
+    return conn.execute("""
+        SELECT DISTINCT name FROM players
+        ORDER BY name ASC
+    """).fetchall()
+
 def winRates(conn):
     return conn.execute("""
         SELECT gp.name,
